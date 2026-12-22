@@ -36,6 +36,7 @@ description: "Get in touch with Tech Force LLC. We offer Fractional CTO services
       <option value="AI Agent Orchestration">AI Agent Orchestration &amp; Strategy</option>
       <option value="Vibe Code Rescue">Vibe Code Rescue</option>
       <option value="Architecture Consulting">Architecture Consulting</option>
+      <option value="Development plans">Development plans</option>
       <option value="SIS Product">Student Information System (SIS)</option>
       <option value="Sound Security">Sound Security</option>
       <option value="Other">Other / Not Sure</option>
@@ -86,20 +87,32 @@ description: "Get in touch with Tech Force LLC. We offer Fractional CTO services
     formData.append('subject', formInputs['subject'].value);
     formData.append('message', formInputs['message'].value);
 
-    const response = await fetch('https://formsubmit.co/jmstewart1127@gmail.com', {
-      method: 'POST',
-      body: formData
-    });
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/11f21c5315b410833d7fac875d9824c3', {
+        method: 'POST',
+        body: formData
+      });
 
-    submitButton.disabled = false;
-    document.querySelector('#spinner').classList.add('hidden');
+      let success = false;
+      try {
+        const data = await response.json();
+        if (data && (data.success === true || data.success === 'true')) success = true;
+      } catch (e) {
+        success = false;
+      }
 
-    if (!response.ok) {
+      if (!success) {
+        document.querySelector('#form-error').classList.remove('hidden');
+        return;
+      }
+
+      document.querySelector('#form-submitted').classList.remove('hidden');
+      form.reset();
+    } catch (e) {
       document.querySelector('#form-error').classList.remove('hidden');
-      return;
+    } finally {
+      submitButton.disabled = false;
+      document.querySelector('#spinner').classList.add('hidden');
     }
-
-    document.querySelector('#form-submitted').classList.remove('hidden');
-    form.reset();
   });
 </script>
