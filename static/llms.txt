@@ -14,6 +14,7 @@ The company operates two business lines: (1) consulting services for startups an
 - [Vibe Code Rescue](/services/): Targeted intervention for failing, stalled, or inherited codebases. Diagnostic retainer plus optional remediation project. Called in when other developers have left a mess.
 - [Architecture Consulting](/services/): System design, platform evaluation, and architecture reviews. Delivered as written documentation, design reviews, or advisory sessions.
 - [OpenClaw Setup & Strategy](/services/): Expert implementation and configuration for organizations adopting OpenClaw.
+- [Plans](/plans/): Monthly development plans — AI-handled dev requests with staging review and your approval before anything goes live. DIY at $50/month, Assisted at $100/month.
 
 ## Products
 

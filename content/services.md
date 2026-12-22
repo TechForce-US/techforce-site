@@ -199,6 +199,16 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
   <p class="font-bold text-primary-600 dark:text-primary-400">Setup fee + optional ongoing advisory retainer</p>
 </div>
 
+<!-- Development Plans -->
+<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+  <h2 class="text-2xl font-black text-gray-900 dark:text-white mb-4">Development Plans</h2>
+  <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+    Monthly plans for ongoing app changes — an AI agent handles your dev requests with staging review
+    and your approval before anything goes live, and a senior engineer steps in when you get stuck.
+    Learn more on the <a href="/plans/" class="text-primary-600 dark:text-primary-400 font-semibold underline">Development Plans page</a>.
+  </p>
+</div>
+
 <div class="mt-10 p-8 bg-primary-600 rounded-2xl text-center">
   <h3 class="text-2xl font-black text-white mb-3">Not Sure Which Service Fits?</h3>
   <p class="text-primary-100 mb-6">Tell us what you're working on and we'll help you figure out the right engagement.</p>

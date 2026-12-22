@@ -3537,6 +3537,10 @@ video {
   color: rgb(255 255 255 / 0.6);
 }
 
+.underline{
+  text-decoration-line: underline;
+}
+
 .antialiased{
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -4239,6 +4243,10 @@ html {
 
 .hover\:opacity-75:hover{
   opacity: 0.75;
+}
+
+.hover\:opacity-90:hover{
+  opacity: 0.9;
 }
 
 .focus\:border-primary-500:focus{
