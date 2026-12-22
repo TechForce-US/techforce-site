@@ -151,7 +151,7 @@ description: "Development plans for Tech Force LLC — AI-handled dev requests w
     formData.append('details', formInputs['details'].value);
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/jmstewart1127@gmail.com', {
+      const response = await fetch('https://formsubmit.co/ajax/11f21c5315b410833d7fac875d9824c3', {
         method: 'POST',
         body: formData
       });
