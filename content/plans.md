@@ -140,7 +140,11 @@ description: "Development plans for Tech Force LLC — AI-handled dev requests w
     form.querySelector('#spinner').classList.remove('hidden');
 
     const formInputs = this.elements;
-    if (formInputs['first_name'].value.length) return;
+    if (formInputs['first_name'].value.length) { // honeypot: silently drop bots
+      submitButton.disabled = false;
+      form.querySelector('#spinner').classList.add('hidden');
+      return;
+    }
 
     const formData = new FormData();
     formData.append('name', formInputs['name'].value);

@@ -28,7 +28,7 @@ description: "Get in touch with Tech Force LLC. We offer Fractional CTO services
   </div>
   <div>
     <label for="subject" class="block mb-2 font-semibold text-gray-900 dark:text-gray-200 text-sm">What brings you here?</label>
-    <select name="subject" id="subject"
+    <select name="subject" id="subject" required
       class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-3 dark:bg-gray-700 dark:border-gray-600 dark:text-white">
       <option value="">Select a service...</option>
       <option value="Fractional CTO">Fractional CTO</option>
@@ -79,7 +79,11 @@ description: "Get in touch with Tech Force LLC. We offer Fractional CTO services
     document.querySelector('#spinner').classList.remove('hidden');
 
     const formInputs = this.elements;
-    if (formInputs['first_name'].value.length) return;
+    if (formInputs['first_name'].value.length) { // honeypot: silently drop bots
+      submitButton.disabled = false;
+      document.querySelector('#spinner').classList.add('hidden');
+      return;
+    }
 
     const formData = new FormData();
     formData.append('name', formInputs['name'].value);

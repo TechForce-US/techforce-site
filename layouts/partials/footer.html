@@ -5,12 +5,12 @@
     <div class="max-w-7xl px-4 py-12 mx-auto sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <a href="/" class="flex items-center gap-3">
-                <img src="/images/tforce_logo.png" class="h-7 w-7 opacity-80" alt="{{ .Site.Title }}" />
+                <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#067385] text-sm font-black text-white opacity-80" aria-hidden="true">T</span>
                 <span class="text-sm font-bold text-white/60 uppercase tracking-tight">{{ .Site.Title }}</span>
             </a>
             <nav class="flex flex-wrap gap-x-6 gap-y-2">
                 {{ range site.Menus.footer }}
-                <a href="{{ .URL | absLangURL }}" class="text-sm text-gray-500 hover:text-gray-300 transition-colors">{{ .Name }}</a>
+                <a href="{{ .URL | absLangURL }}" class="text-sm text-gray-400 hover:text-gray-200 transition-colors">{{ .Name }}</a>
                 {{ end }}
             </nav>
         </div>
