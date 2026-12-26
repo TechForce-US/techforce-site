@@ -3,9 +3,7 @@
          class="flex flex-col max-w-7xl px-4 mx-auto md:items-center md:justify-between md:flex-row md:px-6 lg:px-8">
         <div class="flex flex-row items-center justify-between py-4">
             <a href="/" class="flex items-center gap-3 text-gray-100 transition-opacity hover:opacity-75">
-                <img src="/images/tforce_logo.png"
-                     class="h-8 w-8"
-                     alt="{{ .Site.Title }}" />
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#067385] text-base font-black text-white" aria-hidden="true">T</span>
                 <div class="text-base font-bold tracking-tight text-white uppercase">
                     {{ .Site.Title }}
                 </div>
@@ -66,7 +64,7 @@
             {{ end }}
             {{ end }}
             <a href="/contact/"
-               class="ml-3 mt-2 md:mt-0 px-4 py-2 text-sm font-semibold text-white btn-primary rounded-lg hidden md:block">
+               class="ml-3 mt-2 md:mt-0 px-4 py-2 text-sm font-semibold text-white btn-primary rounded-lg block">
                 Get in Touch
             </a>
             {{ if not .Site.Params.Disable_theme_toggle }}

@@ -1,0 +1,23 @@
+{{- if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": {{ .Site.Title | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "description": {{ .Site.Params.description | jsonify }},
+  "founder": { "@type": "Person", "name": {{ .Site.Params.founder | jsonify }} },
+  "foundingDate": {{ .Site.Params.founded | jsonify }},
+  "areaServed": {{ .Site.Params.area_served | jsonify }},
+  "slogan": {{ .Site.Params.moto | jsonify }},
+  "makesOffer": [
+    { "@type": "Offer", "name": "Fractional CTO", "priceSpecification": { "@type": "PriceSpecification", "minPrice": "3000", "maxPrice": "8000", "priceCurrency": "USD", "unitText": "month" } },
+    { "@type": "Offer", "name": "Application Development" },
+    { "@type": "Offer", "name": "AI Agent Orchestration & Strategy" },
+    { "@type": "Offer", "name": "Vibe Code Rescue" },
+    { "@type": "Offer", "name": "Architecture Consulting" },
+    { "@type": "Offer", "name": "OpenClaw Setup & Strategy" }
+  ]
+}
+</script>
+{{- end }}

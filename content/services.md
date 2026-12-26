@@ -14,7 +14,7 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
 </p>
 
 <!-- Fractional CTO -->
-<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+<div id="fractional-cto" class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
   <div class="flex items-start gap-5 mb-4">
     <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 rounded-xl flex items-center justify-center shrink-0">
       <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -47,7 +47,7 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
 </div>
 
 <!-- Application Development -->
-<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+<div id="application-development" class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
   <div class="flex items-start gap-5 mb-4">
     <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 rounded-xl flex items-center justify-center shrink-0">
       <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -86,7 +86,7 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
 </div>
 
 <!-- AI Agent Orchestration -->
-<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+<div id="ai-agent-orchestration" class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
   <div class="flex items-start gap-5 mb-4">
     <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 rounded-xl flex items-center justify-center shrink-0">
       <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -111,7 +111,7 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
 </div>
 
 <!-- Vibe Code Rescue -->
-<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+<div id="vibe-code-rescue" class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
   <div class="flex items-start gap-5 mb-4">
     <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 rounded-xl flex items-center justify-center shrink-0">
       <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -147,7 +147,7 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
 </div>
 
 <!-- Architecture Consulting -->
-<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+<div id="architecture-consulting" class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
   <div class="flex items-start gap-5 mb-4">
     <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 rounded-xl flex items-center justify-center shrink-0">
       <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -183,7 +183,7 @@ description: "Tech Force LLC is an AI consulting company offering Fractional CTO
 </div>
 
 <!-- OpenClaw -->
-<div class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
+<div id="openclaw-setup-strategy" class="mb-12 p-8 bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-700">
   <div class="flex items-start gap-5 mb-4">
     <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 rounded-xl flex items-center justify-center shrink-0">
       <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">

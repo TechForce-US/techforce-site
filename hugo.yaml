@@ -51,8 +51,11 @@ markup:
 params:
   author: Tech Force LLC
   authorimage: ../assets/images/global/author.webp
-  og_image: /images/tailbliss-cover.png
+  og_image: /images/og-image.png
   moto: "Fractional CTO · Custom Software · AI Strategy"
+  founder: Jacob Stewart
+  founded: 2023
+  area_served: Kansas, United States (and remote)
   description: "Tech Force LLC delivers senior-level engineering and strategic technical leadership to startups and SMBs — at a fraction of the cost of a full-time hire. Fractional CTO, custom software development, and AI consulting."
   keywords: "ai agency, ai consulting, ai consulting companies, ai technology companies, artificial intelligence agency, artificial intelligence consulting companies, forward deployed engineers, fractional CTO, custom software development"
   disable_theme_toggle: false
